@@ -1,0 +1,8 @@
+{
+  "name": "tpm-be-miniproject1-matcharu",
+  "version": "1.0.0",
+  "description": "Web menu & pemesanan kafe MATCHARU (HTML + Vanilla JS ES Modules)",
+  "type": "module",
+  "author": "DEWI SALSABILA RAMADHANI",
+  "license": "ISC"
+}
